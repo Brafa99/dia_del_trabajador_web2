@@ -6,13 +6,16 @@
 
   <link rel="stylesheet" href="css/styles.css">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- ICONOS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 </head>
 <body>
 
 <!-- NAVBAR -->
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
   <div class="container">
-    <a class="navbar-brand" href="index.html">Día del Trabajador</a>
+    <a class="navbar-brand fw-bold" href="index.html">Día del Trabajador</a>
 
     <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
       <span class="navbar-toggler-icon"></span>
@@ -33,77 +36,125 @@
 </nav>
 
 <!-- HEADER -->
-<header class="text-white text-center p-4">
+<header class="text-white text-center p-3">
   <h1>Derechos Laborales</h1>
-  <p>Principales derechos que protegen a los trabajadores</p>
+  <p class="lead">Principios fundamentales para un trabajo digno</p>
 </header>
 
 <!-- INTRO -->
 <div class="container mt-4 text-center">
-  <h3>Importancia de los derechos laborales</h3>
-  <p>
-    Los derechos laborales garantizan condiciones justas y dignas para los trabajadores.
-    Estos derechos han sido logrados gracias a años de lucha y organización, y son fundamentales
-    para el desarrollo de una sociedad equitativa.
+  <h3>¿Qué son los derechos laborales?</h3>
+  <p class="px-md-5">
+    Los derechos laborales son un conjunto de normas y principios que protegen a los trabajadores
+    en su relación con el empleador. Estos derechos buscan garantizar condiciones justas, seguras
+    y equitativas, promoviendo el bienestar social y económico. A nivel internacional, organismos
+    como la Organización Internacional del Trabajo (OIT) establecen estándares que muchos países
+    adoptan en sus legislaciones.
   </p>
 </div>
 
 <!-- TABLA -->
 <div class="container mt-4 mb-4">
-  <div class="table-responsive">
-    <table class="table table-bordered table-hover align-middle">
+  <div class="table-responsive shadow rounded">
+    <table class="table table-hover align-middle">
       <thead class="table-dark text-center">
         <tr>
-          <th>Derecho</th>
+          <th><i class="bi bi-check-circle"></i> Derecho</th>
           <th>Descripción</th>
           <th>Importancia</th>
+          <th>Ejemplo</th>
         </tr>
       </thead>
       <tbody>
         <tr>
           <td>Salario justo</td>
-          <td>Remuneración adecuada por el trabajo realizado.</td>
-          <td>Permite cubrir necesidades básicas.</td>
+          <td>Remuneración adecuada según el trabajo realizado.</td>
+          <td>Permite cubrir necesidades básicas y mejorar la calidad de vida.</td>
+          <td>Pago mínimo legal establecido por el Estado.</td>
         </tr>
         <tr>
-          <td>Jornada laboral</td>
-          <td>Límite de horas de trabajo diarias.</td>
-          <td>Evita explotación laboral.</td>
+          <td>Jornada laboral limitada</td>
+          <td>Establece un máximo de horas de trabajo diarias.</td>
+          <td>Evita la explotación y protege la salud del trabajador.</td>
+          <td>Jornada de 8 horas diarias.</td>
         </tr>
         <tr>
-          <td>Vacaciones</td>
-          <td>Derecho a descanso anual remunerado.</td>
-          <td>Mejora la salud y productividad.</td>
+          <td>Descanso y vacaciones</td>
+          <td>Derecho a pausas laborales y vacaciones remuneradas.</td>
+          <td>Mejora el bienestar físico y mental.</td>
+          <td>Vacaciones anuales pagadas.</td>
         </tr>
         <tr>
           <td>Seguridad social</td>
-          <td>Acceso a servicios de salud y protección.</td>
-          <td>Brinda estabilidad al trabajador.</td>
+          <td>Acceso a salud, pensiones y seguros.</td>
+          <td>Brinda estabilidad y protección ante riesgos.</td>
+          <td>Seguro médico o jubilación.</td>
         </tr>
         <tr>
           <td>Libertad sindical</td>
-          <td>Derecho a formar o unirse a sindicatos.</td>
-          <td>Permite defender intereses colectivos.</td>
+          <td>Derecho a organizarse en sindicatos.</td>
+          <td>Permite defender derechos colectivos.</td>
+          <td>Afiliación a sindicatos laborales.</td>
+        </tr>
+        <tr>
+          <td>Igualdad laboral</td>
+          <td>Prohíbe la discriminación en el trabajo.</td>
+          <td>Garantiza oportunidades equitativas.</td>
+          <td>Igual salario por igual trabajo.</td>
         </tr>
       </tbody>
     </table>
   </div>
 </div>
 
-<!-- EXTRA -->
+<!-- SECCION EXTRA -->
 <div class="container mb-4">
-  <div class="card p-3">
+  <div class="row g-4 text-center">
+
+    <div class="col-md-4">
+      <div class="card p-3 h-100">
+        <i class="bi bi-shield-check fs-2 text-success"></i>
+        <h5 class="mt-2">Protección</h5>
+        <p>Los derechos laborales protegen al trabajador frente a abusos.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card p-3 h-100">
+        <i class="bi bi-people fs-2 text-primary"></i>
+        <h5 class="mt-2">Equidad</h5>
+        <p>Promueven igualdad de condiciones para todos.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card p-3 h-100">
+        <i class="bi bi-graph-up fs-2 text-warning"></i>
+        <h5 class="mt-2">Desarrollo</h5>
+        <p>Impulsan el crecimiento económico y social.</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- CONCLUSION -->
+<div class="container mb-4">
+  <div class="card p-4 text-center">
     <h5>Conclusión</h5>
     <p>
-      Respetar los derechos laborales es fundamental para garantizar condiciones dignas
-      de trabajo. A pesar de los avances, aún existen desafíos en muchos países.
+      Los derechos laborales son fundamentales para construir una sociedad justa y equilibrada.
+      Aunque se han logrado avances importantes, aún existen desafíos en muchas partes del mundo,
+      lo que hace necesario continuar promoviendo su respeto y cumplimiento.
     </p>
   </div>
 </div>
 
 <!-- FOOTER -->
 <footer class="bg-dark text-white text-center p-3 mt-4">
-  <p>Brayan Rafael - 2026</p>
+  <p>Autor: Brayan Rafael Condori Chambi</p>
+  <p>Desarrollo Web II</p>
+  <p>2026</p>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>

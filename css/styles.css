@@ -1,24 +1,19 @@
-/* ====== BASE ====== */
+/* ===================== */
+/* BASE */
+/* ===================== */
+
 body {
-  background: linear-gradient(to right, #e9ecef, #f8f9fa);
-  font-family: Arial, sans-serif;
-  animation: fadePage 0.4s ease-in;
-  margin: 0;
-  padding: 0;
+  background: linear-gradient(120deg, #eef2f7, #f8f9fa);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  scroll-behavior: smooth;
 }
 
-@keyframes fadePage {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
+/* ===================== */
+/* NAVBAR */
+/* ===================== */
 
-/* ====== NAVBAR ====== */
 .navbar {
-  box-shadow: 0px 3px 8px rgba(0,0,0,0.2);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
 }
 
 .navbar-brand {
@@ -26,141 +21,289 @@ body {
   letter-spacing: 1px;
 }
 
-/* ====== HEADER ====== */
-header {
-  background: linear-gradient(135deg, #0d6efd, #0a58ca);
-  color: white;
-  box-shadow: 0px 4px 12px rgba(0,0,0,0.25);
+.nav-link {
+  position: relative;
+  transition: all 0.3s ease;
 }
 
-header h1 {
-  font-size: 30px;
-  margin-bottom: 5px;
+.nav-link:hover {
+  color: #ffc107 !important;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background: #ffc107;
+  transition: width 0.3s;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* ===================== */
+/* HERO (INDEX) */
+/* ===================== */
+
+.hero-section {
+  height: 40vh; /* antes 60vh */
+  min-height: 280px;
+  background: url('../img/img1.jpg') center/cover no-repeat;
+  position: relative;
+}
+
+.hero-section .overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+}
+
+.hero-section .content {
+  position: relative;
+  z-index: 2;
+}
+
+/* ===================== */
+/* HEADER GENERAL */
+/* ===================== */
+
+header {
+  background: linear-gradient(135deg, #0d6efd, #084298);
+  color: white;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  padding: 30px 15px; /* antes muy grande */
+  text-align: center;
 }
 
 header p {
-  margin: 0;
-  opacity: 0.9;
+  color: #e9ecef; /* gris claro visible */
+  font-weight: 500;
 }
 
-/* ====== TITULOS ====== */
+header h1 {
+  font-weight: bold;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.4);
+  letter-spacing: 1px;
+}
+
+/* ===================== */
+/* TEXTOS */
+/* ===================== */
+
 h1, h2, h3 {
-  font-weight: bold;
+  font-weight: 700;
 }
 
-h3 {
-  color: #0d6efd;
-}
-
-/* ====== CONTENEDORES ====== */
-.container {
-  animation: fadeIn 0.5s ease-in;
-}
-
-/* ====== CARDS ====== */
-.card {
-  border-radius: 12px;
-  overflow: hidden;
-  transition: all 0.25s ease;
-  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
-  border: none;
-}
-
-.card:hover {
-  transform: translateY(-5px) scale(1.02);
-  box-shadow: 0px 8px 18px rgba(0,0,0,0.3);
-}
-
-.card-title {
-  font-weight: bold;
-  color: #0d6efd;
-}
-
-.card-text {
-  font-size: 14px;
+p {
   color: #555;
 }
 
-/* ====== TABLAS ====== */
-table {
-  background: white;
-  border-radius: 10px;
+/* ===================== */
+/* CAROUSEL */
+/* ===================== */
+
+.carousel {
+  border-radius: 15px;
   overflow: hidden;
-  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
 }
 
-thead {
-  font-size: 15px;
+.carousel img {
+  height: 400px;
+  object-fit: cover;
+  filter: brightness(0.7); /* más oscuro = mejor contraste */
 }
 
-/* ====== ACORDEON ====== */
-.accordion-button {
+.carousel-caption,
+.custom-caption {
+  background: rgba(0,0,0,0.75); /* más fuerte */
+  padding: 10px 15px;
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+}
+
+/* 🔥 CLAVE: TEXTO */
+.carousel-caption p,
+.custom-caption p {
+  color: #ffffff;
+  font-weight: 600;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.9);
+  margin: 0;
+}
+
+/* ===================== */
+/* CARDS */
+/* ===================== */
+
+.card {
+  border: none;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.card:hover,
+.card-hover:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+.card h5 {
   font-weight: bold;
 }
 
-.accordion-button:not(.collapsed) {
-  background-color: #0d6efd;
-  color: white;
+/* ===================== */
+/* TABLAS */
+/* ===================== */
+
+table {
+  border-radius: 10px;
+  overflow: hidden;
 }
 
-/* ====== LISTAS ====== */
-.list-group-item {
-  transition: 0.2s;
+.table-hover tbody tr:hover {
+  background-color: rgba(13,110,253,0.1);
+  transition: 0.3s;
 }
 
-.list-group-item:hover {
-  background-color: #0d6efd;
-  color: white;
+/* ===================== */
+/* ACORDEON */
+/* ===================== */
+
+.accordion-button {
+  font-weight: bold;
+  transition: all 0.3s ease;
 }
 
-/* ====== FORMULARIO ====== */
-form {
-  background: white;
-  padding: 25px;
-  border-radius: 12px;
-  box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+.accordion-button:hover {
+  background-color: #e7f1ff;
 }
 
-input, textarea {
-  border-radius: 8px !important;
+/* ===================== */
+/* MEJORA VISUAL FORMULARIO */
+/* ===================== */
+
+.form-control {
+  border: 2px solid #8E7BA8; /* 🔥 color base */
+  border-radius: 10px;
 }
 
-input:focus, textarea:focus {
-  border-color: #0d6efd !important;
-  box-shadow: 0px 0px 5px rgba(13,110,253,0.5) !important;
+/* Hover */
+.form-control:hover {
+  border-color: #6f5f8c; /* 🔥 un poco más oscuro */
 }
 
-/* ====== BOTONES ====== */
+/* Focus (cuando escribe) */
+.form-control:focus {
+  border-color: #5a4a75;
+  box-shadow: 0 0 6px rgba(142, 123, 168, 0.4);
+  outline: none;
+}
+
+.input-group-text {
+  border: 2px solid #8E7BA8;
+  border-right: none;
+  background-color: #f8f6fb; /* leve tono del mismo color */
+}
+
+
+/* ===================== */
+/* BOTONES */
+/* ===================== */
+
 .btn {
   border-radius: 25px;
-  transition: 0.2s;
+  transition: all 0.3s ease;
 }
 
 .btn:hover {
   transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
 }
 
-/* ====== MODAL ====== */
+.input-group-text {
+  background-color: #f1f1f1;
+  border: 2px solid #bdbdbd;
+  border-right: none; /* 🔥 evita doble borde */
+}
+
+.input-group .form-control {
+  border-left: none; /* 🔥 se une al icono */
+}
+
+/* ===================== */
+/* MODAL */
+/* ===================== */
+
 .modal-content {
-  border-radius: 12px;
+  border-radius: 15px;
+  animation: fadeInUp 0.4s ease;
 }
 
-/* ====== FOOTER ====== */
+/* ===================== */
+/* FOOTER */
+/* ===================== */
+
+/* ===================== */
+/* FOOTER */
+/* ===================== */
+
 footer {
-  box-shadow: 0px -3px 8px rgba(0,0,0,0.2);
-  font-size: 14px;
+  background: #212529; /* mismo plomo oscuro Bootstrap */
+  color: #ffffff; /* blanco real */
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0 -4px 12px rgba(0,0,0,0.25);
+  font-size: 0.95rem;
 }
 
-/* ====== IMAGENES ====== */
+footer p {
+  margin: 5px 0;
+  color: #f1f1f1; /* blanco suave (no gris apagado) */
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+/* ===================== */
+/* IMÁGENES */
+/* ===================== */
+
 img {
-  border-radius: 6px;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
 }
 
-/* ====== ANIMACIONES ====== */
+img:hover {
+  transform: scale(1.02);
+}
+
+/* ===================== */
+/* ANIMACIONES */
+/* ===================== */
+
+.fade-in {
+  animation: fadeIn 1s ease-in;
+}
+
 @keyframes fadeIn {
   from {
     opacity: 0;
-    transform: translateY(10px);
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
   }
   to {
     opacity: 1;

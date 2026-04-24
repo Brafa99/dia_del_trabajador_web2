@@ -6,13 +6,16 @@
 
   <link rel="stylesheet" href="css/styles.css">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- ICONOS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 </head>
 <body>
 
 <!-- NAVBAR -->
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
   <div class="container">
-    <a class="navbar-brand" href="index.html">Día del Trabajador</a>
+    <a class="navbar-brand fw-bold" href="index.html">Día del Trabajador</a>
 
     <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
       <span class="navbar-toggler-icon"></span>
@@ -33,31 +36,69 @@
 </nav>
 
 <!-- HEADER -->
-<header class="text-white text-center p-4">
+<header class="text-white text-center p-3">
   <h1>Feriado en Bolivia</h1>
-  <p>Celebración del Día del Trabajador</p>
+  <p class="lead">Celebración del Día del Trabajador</p>
 </header>
 
 <!-- INTRO -->
 <div class="container text-center mt-4">
-  <h3>1 de mayo en Bolivia</h3>
-  <p>
-    El 1 de mayo es un feriado nacional en Bolivia en conmemoración del Día Internacional del Trabajador.
-    En esta fecha se reconoce el esfuerzo de los trabajadores y se realizan diversas actividades sociales
-    y sindicales en todo el país.
+  <h3>El 1 de mayo en Bolivia</h3>
+  <p class="px-md-5">
+    En Bolivia, el 1 de mayo es un feriado nacional establecido por ley. En esta fecha se reconoce
+    el esfuerzo de los trabajadores y se realizan marchas, actos oficiales y actividades organizadas
+    por sindicatos. Es un día de reflexión sobre los derechos laborales y el rol del trabajador en
+    la sociedad.
   </p>
 </div>
 
-<!-- BOTON -->
+<!-- CARDS INFORMATIVAS -->
+<div class="container mt-4">
+  <div class="row g-4 text-center">
+
+    <div class="col-md-4">
+      <div class="card p-3 h-100 shadow">
+        <i class="bi bi-people fs-2 text-primary"></i>
+        <h5 class="mt-2">Marchas</h5>
+        <p>
+          Los trabajadores participan en marchas organizadas por sindicatos para expresar sus demandas.
+        </p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card p-3 h-100 shadow">
+        <i class="bi bi-calendar-check fs-2 text-success"></i>
+        <h5 class="mt-2">Feriado nacional</h5>
+        <p>
+          Es un día de descanso obligatorio donde la mayoría de actividades laborales se suspenden.
+        </p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card p-3 h-100 shadow">
+        <i class="bi bi-megaphone fs-2 text-danger"></i>
+        <h5 class="mt-2">Demandas laborales</h5>
+        <p>
+          Se presentan propuestas y reclamos relacionados con derechos laborales y mejoras sociales.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- BOTON MODAL -->
 <div class="container mt-4 mb-4 text-center">
   <button class="btn btn-primary px-4 py-2 shadow" data-bs-toggle="modal" data-bs-target="#info">
-    Ver más información
+    Ver información detallada
   </button>
 </div>
 
-<!-- MODAL COMPLETO -->
+<!-- MODAL -->
 <div class="modal fade" id="info" tabindex="-1">
-  <div class="modal-dialog">
+  <div class="modal-dialog modal-lg">
     <div class="modal-content">
 
       <div class="modal-header">
@@ -67,18 +108,25 @@
 
       <div class="modal-body">
         <p>
-          En Bolivia, el Día del Trabajador es una fecha significativa donde se realizan marchas,
-          actos conmemorativos y reuniones organizadas por sindicatos y trabajadores.
+          El Día del Trabajador en Bolivia es una jornada significativa donde se combinan
+          actos conmemorativos, marchas y actividades organizadas por sindicatos.
         </p>
 
         <p>
-          También es un día de descanso obligatorio, establecido por ley, donde la mayoría de
-          las actividades laborales se suspenden.
+          Este día también es utilizado para evaluar los avances en materia de derechos laborales,
+          así como para plantear nuevas demandas relacionadas con salarios, condiciones de trabajo
+          y seguridad social.
         </p>
 
         <p>
-          Esta fecha permite reflexionar sobre los avances en derechos laborales, así como los
-          desafíos actuales que enfrentan los trabajadores en el país.
+          En ciudades como La Paz, Cochabamba y Santa Cruz, se realizan movilizaciones donde
+          participan diferentes sectores laborales, mostrando la importancia del movimiento obrero
+          en la vida política y social del país.
+        </p>
+
+        <p>
+          Además de su carácter reivindicativo, el 1 de mayo también es una oportunidad para
+          reconocer el aporte de los trabajadores al desarrollo económico y social de Bolivia.
         </p>
       </div>
 
@@ -92,18 +140,21 @@
 
 <!-- EXTRA -->
 <div class="container mb-4">
-  <div class="card p-3 text-center">
+  <div class="card p-4 text-center">
     <h5>Importancia del feriado</h5>
     <p>
-      Más allá de ser un día libre, el 1 de mayo representa la lucha histórica de los trabajadores
-      por mejores condiciones laborales y una oportunidad para valorar su aporte a la sociedad.
+      Más que un día libre, el 1 de mayo representa la historia de lucha de los trabajadores
+      bolivianos. Es una fecha para reflexionar sobre los logros alcanzados y los desafíos que aún
+      persisten en el ámbito laboral.
     </p>
   </div>
 </div>
 
 <!-- FOOTER -->
 <footer class="bg-dark text-white text-center p-3 mt-4">
-  <p>Brayan Rafael - 2026</p>
+  <p>Autor: Brayan Rafael Condori Chambi</p>
+  <p>Desarrollo Web II</p>
+  <p>2026</p>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>

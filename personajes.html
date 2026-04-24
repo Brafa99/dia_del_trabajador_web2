@@ -6,13 +6,16 @@
 
   <link rel="stylesheet" href="css/styles.css">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- ICONOS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 </head>
 <body>
 
 <!-- NAVBAR -->
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
   <div class="container">
-    <a class="navbar-brand" href="index.html">Día del Trabajador</a>
+    <a class="navbar-brand fw-bold" href="index.html">Día del Trabajador</a>
 
     <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
       <span class="navbar-toggler-icon"></span>
@@ -33,81 +36,116 @@
 </nav>
 
 <!-- HEADER -->
-<header class="text-white text-center p-4">
-  <h1>Personajes Históricos</h1>
-  <p>Figuras importantes en la lucha de los trabajadores</p>
+<header class="text-white text-center p-3">
+  <h1>Personajes Bolivianos</h1>
+  <p class="lead">Referentes en la lucha por los derechos laborales</p>
 </header>
 
 <!-- INTRO -->
 <div class="container mt-4 text-center">
-  <h3>Líderes y referentes</h3>
-  <p>
-    A lo largo de la historia, diversas personas han contribuido a la defensa de los derechos laborales.
-    A continuación se presentan algunos personajes importantes, especialmente en el contexto boliviano.
+  <h3>Líderes del movimiento obrero en Bolivia</h3>
+  <p class="px-md-5">
+    En Bolivia, el movimiento obrero ha sido impulsado por diversas figuras que lucharon por mejores
+    condiciones laborales, justicia social y derechos fundamentales. Estos personajes han dejado
+    un legado importante en la historia del país.
   </p>
 </div>
 
-<!-- LISTA MEJORADA -->
+<!-- CARDS -->
 <div class="container mt-4 mb-4">
-  <ul class="list-group">
+  <div class="row g-4">
 
-    <li class="list-group-item">
-      <h5>Juan Lechín Oquendo <span class="badge bg-primary">Sindicalista</span></h5>
-      <p>
-        Fue uno de los líderes sindicales más importantes de Bolivia y dirigente de la Central Obrera Boliviana (COB).
-        Participó activamente en la Revolución Nacional de 1952.
-      </p>
-    </li>
+    <!-- 1 -->
+    <div class="col-md-4">
+      <div class="card h-100 shadow">
+        <div class="card-body">
+          <h5 class="card-title">Juan Lechín Oquendo</h5>
+          <span class="badge bg-primary mb-2">Sindicalista</span>
+          <p class="card-text">
+            Fue uno de los líderes sindicales más influyentes de Bolivia y dirigente de la Central Obrera Boliviana (COB).
+            Tuvo un papel clave en la Revolución Nacional de 1952 y en la organización del movimiento obrero.
+          </p>
+        </div>
+      </div>
+    </div>
 
-    <li class="list-group-item">
-      <h5>Marcelo Quiroga Santa Cruz <span class="badge bg-success">Político</span></h5>
-      <p>
-        Político y defensor de los derechos sociales. Promovió la nacionalización de los recursos naturales
-        y luchó contra la corrupción. Es recordado como una figura clave en la defensa de los trabajadores.
-      </p>
-    </li>
+    <!-- 2 -->
+    <div class="col-md-4">
+      <div class="card h-100 shadow">
+        <div class="card-body">
+          <h5 class="card-title">Marcelo Quiroga Santa Cruz</h5>
+          <span class="badge bg-success mb-2">Político</span>
+          <p class="card-text">
+            Político y líder social boliviano que defendió los derechos de los trabajadores y promovió
+            la nacionalización de los recursos naturales. Es recordado por su lucha contra la corrupción
+            y su compromiso con la justicia social.
+          </p>
+        </div>
+      </div>
+    </div>
 
-    <li class="list-group-item">
-      <h5>Domitila Barrios de Chungara <span class="badge bg-warning text-dark">Líder social</span></h5>
-      <p>
-        Activista minera que representó a las amas de casa del sector minero. Fue una figura importante
-        en la lucha por los derechos laborales y sociales en Bolivia.
-      </p>
-    </li>
+    <!-- 3 -->
+    <div class="col-md-4">
+      <div class="card h-100 shadow">
+        <div class="card-body">
+          <h5 class="card-title">Domitila Barrios de Chungara</h5>
+          <span class="badge bg-warning text-dark mb-2">Líder social</span>
+          <p class="card-text">
+            Activista minera que representó a las amas de casa del sector minero. Fue una figura clave
+            en la defensa de los derechos laborales y sociales, especialmente durante las dictaduras
+            militares en Bolivia.
+          </p>
+        </div>
+      </div>
+    </div>
 
-    <li class="list-group-item">
-      <h5>Guillermo Lora <span class="badge bg-danger">Teórico</span></h5>
-      <p>
-        Intelectual y dirigente trotskista que influyó en el movimiento obrero boliviano a través de sus ideas
-        sobre organización sindical y lucha de clases.
-      </p>
-    </li>
+    <!-- 4 -->
+    <div class="col-md-4">
+      <div class="card h-100 shadow">
+        <div class="card-body">
+          <h5 class="card-title">Guillermo Lora</h5>
+          <span class="badge bg-danger mb-2">Teórico</span>
+          <p class="card-text">
+            Intelectual y dirigente trotskista que influyó en el movimiento obrero boliviano a través
+            de sus escritos y teorías sobre la organización sindical y la lucha de clases.
+          </p>
+        </div>
+      </div>
+    </div>
 
-    <li class="list-group-item">
-      <h5>Óscar Salas Moya <span class="badge bg-secondary">Historiador</span></h5>
-      <p>
-        Investigador e historiador boliviano que documentó el desarrollo del movimiento obrero y sindical
-        en el país, aportando al conocimiento de su evolución.
-      </p>
-    </li>
+    <!-- 5 -->
+    <div class="col-md-4">
+      <div class="card h-100 shadow">
+        <div class="card-body">
+          <h5 class="card-title">Óscar Salas Moya</h5>
+          <span class="badge bg-secondary mb-2">Historiador</span>
+          <p class="card-text">
+            Investigador e historiador que documentó el desarrollo del movimiento obrero en Bolivia,
+            contribuyendo al conocimiento de su evolución y su importancia en la sociedad.
+          </p>
+        </div>
+      </div>
+    </div>
 
-  </ul>
+  </div>
 </div>
 
 <!-- EXTRA -->
 <div class="container mb-4">
-  <div class="card p-3 text-center">
-    <h5>Importancia</h5>
+  <div class="card p-4 text-center">
+    <h5>Importancia histórica</h5>
     <p>
-      Estos personajes contribuyeron significativamente a la construcción de derechos laborales.
-      Sus acciones siguen siendo referencia en la actualidad.
+      Estos personajes representan la lucha constante por mejorar las condiciones laborales en Bolivia.
+      Sus acciones y aportes han sido fundamentales para el desarrollo de los derechos laborales en el país.
     </p>
   </div>
 </div>
 
 <!-- FOOTER -->
 <footer class="bg-dark text-white text-center p-3 mt-4">
-  <p>Brayan Rafael - 2026</p>
+  <p>Autor: Brayan Rafael Condori Chambi</p>
+  <p>Desarrollo Web II</p>
+  <p>2026</p>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
